@@ -2887,6 +2887,11 @@ connections_data = [
         "ls_requires": [{ "item": "Cloud Leap" }, { "item": "Ledge Grab" }] # CL + LS vault
     },
     {
+        "from": "ED (Living Area) - Opera Theater Roofs", "to": "ED (Living Area) - Tao Fruit",
+        "medium_requires": [{"item": "Trick - Bow Hover"}],
+        "ls_requires": [{"item": "Cloud Leap"}, {"item": "Ledge Grab"}]  # parry hover
+    },
+    {
         "from": "ED (Living Area) - East Building Rooftops Chest", "to": "ED (Living Area) - Tao Fruit",
         "requires": [{ "item": "Cloud Leap" }],
         "ls_requires": [
